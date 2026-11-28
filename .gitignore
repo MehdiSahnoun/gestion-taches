@@ -1,0 +1,7 @@
+.env
+.env.staging
+.env.deploy
+*.log
+logs/
+vendor/
+.DS_Store

@@ -9,7 +9,7 @@
 </head>
 
 <body>
-    <h1>Welcome to CRUD-Docker-PHP-MySQL</h1>
+    <h1>Welcome to CRUD-Docker-PHP-MySQL (v1.0.1)</h1>
     <p>This is a simple CRUD application using Docker, PHP, and MySQL.</p>
     <?php
     // Database connection

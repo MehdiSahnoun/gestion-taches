@@ -1,0 +1,9 @@
+.git/
+.env
+.env.staging
+.env.deploy
+*.log
+logs/
+docs/
+scripts/
+README.md
